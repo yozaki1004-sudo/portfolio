@@ -90,7 +90,7 @@ AIを活用した動画編集Webアプリ。ブラウザ完結型の編集ワー
 
 ## ■ AI銀行格付シミュレーター PRO
 🟠 **UIプロトタイプ**｜製作期間:約4時間
-**Live:** https://bank-rating-simulator.onrender.com/
+**Live:** https://bank-rating-simulator.web.app
 
 財務データから銀行の信用格付(債務者区分)を推定するシミュレーター。
 
