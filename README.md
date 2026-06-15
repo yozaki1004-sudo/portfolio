@@ -25,7 +25,7 @@
 
 ## ■ DocFlow PRO ― 帳票・日報管理システム
 🟢 **本実装・開発継続中**｜製作期間:約1.5ヶ月
-**Live:** https://docflow-demo.web.app/daily-report
+**Live:** 
 **使用技術:** React / Firebase(Authentication・Firestore・Hosting) / 生成AI API
 
 日報をはじめとする社内帳票のデジタル化・ワークフロー管理システム。紙やExcelに散在しがちな日次報告を一元管理し、入力〜承認までを効率化。本ポートフォリオのフラッグシップ作品。
